@@ -1,13 +1,13 @@
 {
-  "apkSizeBytes": 4792672,
+  "apkSizeBytes": 4797220,
   "apkSizeMB": "4.6 MB",
   "apkUrl": "https://github.com/loveaisamim-web/clearfloat-releases/releases/download/latest/app-release.apk",
   "notes": [
-    "Crash fix: app no longer kicks you out on launch on Android 13/14 / \u0995\u09cd\u09b0\u09cd\u09af\u09be\u09b6 \u09a0\u09bf\u0995 \u0995\u09b0\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7 \u2014 \u09a2\u09c1\u0995\u09b2\u09c7\u0987 \u0986\u09b0 \u09ac\u09c7\u09b0 \u0995\u09b0\u09c7 \u09a6\u09c7\u09ac\u09c7 \u09a8\u09be",
-    "Fixed registerReceiver for Android 13+ (RECEIVER_NOT_EXPORTED) / Android 13+ \u098f\u09b0 \u099c\u09a8\u09cd\u09af \u09b0\u09bf\u09b8\u09bf\u09ad\u09be\u09b0 \u09a0\u09bf\u0995 \u0995\u09b0\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7",
-    "Update dialog no longer pops up falsely on every launch / \u09ad\u09c1\u09b2 \u0995\u09b0\u09c7 \u09ac\u09be\u09b0\u09ac\u09be\u09b0 \u0986\u09aa\u09a1\u09c7\u099f \u09a1\u09be\u09af\u09bc\u09be\u09b2\u0997 \u0986\u09b8\u09ac\u09c7 \u09a8\u09be"
+    "Facebook Lite now found in the app list (system apps included) / Facebook Lite \u098f\u0996\u09a8 \u0985\u09cd\u09af\u09be\u09aa\u09c7\u09b0 \u09a4\u09be\u09b2\u09bf\u0995\u09be\u09af\u09bc \u09aa\u09be\u0993\u09af\u09bc\u09be \u09af\u09be\u09ac\u09c7",
+    "Floating window X button now really closes it / \u09ab\u09cd\u09b2\u09cb\u099f\u09bf\u0982 \u0989\u0987\u09a8\u09cd\u09a1\u09cb\u09b0 X \u09ac\u09cb\u09a4\u09be\u09ae \u098f\u0996\u09a8 \u09b8\u09a4\u09cd\u09af\u09bf\u0987 \u09ac\u09a8\u09cd\u09a7 \u0995\u09b0\u09c7",
+    "Professional redesign: midnight navy + cyan-purple glass UI / \u09a8\u09a4\u09c1\u09a8 \u09aa\u09cd\u09b0\u09ab\u09c7\u09b6\u09a8\u09be\u09b2 \u09a1\u09bf\u099c\u09be\u0987\u09a8 \u2014 \u09ae\u09bf\u09a1\u09a8\u09be\u0987\u099f \u09a8\u09c7\u09ad\u09bf \u0986\u09b0 \u09b8\u09be\u09af\u09bc\u09be\u09a8-\u09aa\u09be\u09b0\u09cd\u09aa\u09b2 \u0997\u09cd\u09b2\u09be\u09b8"
   ],
   "releaseDate": "2026-12-02",
-  "versionCode": 4,
-  "versionName": "1.2.1"
+  "versionCode": 5,
+  "versionName": "1.3.0"
 }
