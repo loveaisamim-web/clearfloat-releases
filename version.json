@@ -1,1 +1,14 @@
-{"apkSizeBytes":0,"apkSizeMB":"—","apkUrl":"https://github.com/loveaisamim-web/clearfloat-releases/releases/download/latest/app-release.apk","notes":["Dual-repo: source stays private, APK publishes to the public releases repo / সোর্স প্রাইভেট থাকবে, APK যাবে পাবলিক রিলিজ repo-তে","Fixed keystore: updates now install without uninstall / একই keystore দিয়ে সাইন — আনইনস্টল ছাড়াই আপডেট হবে","Beautiful animated update dialog with size and changelog / সুন্দর অ্যানিমেটেড আপডেট ডায়ালগ — সাইজ আর কি কি বদলেছে দেখা যাবে","Glowing glass UI and smart-hide floating window / গ্লোয়িং গ্লাস UI আর স্মার্ট-হাইড ফ্লোটিং উইন্ডো"],"releaseDate":"2026-12-02","versionCode":3,"versionName":"1.2.0"}
+{
+  "apkSizeBytes": 4791664,
+  "apkSizeMB": "4.6 MB",
+  "apkUrl": "https://github.com/loveaisamim-web/clearfloat-releases/releases/download/latest/app-release.apk",
+  "notes": [
+    "Dual-repo: source stays private, APK publishes to the public releases repo / \u09b8\u09cb\u09b0\u09cd\u09b8 \u09aa\u09cd\u09b0\u09be\u0987\u09ad\u09c7\u099f \u09a5\u09be\u0995\u09ac\u09c7, APK \u09af\u09be\u09ac\u09c7 \u09aa\u09be\u09ac\u09b2\u09bf\u0995 \u09b0\u09bf\u09b2\u09bf\u099c repo-\u09a4\u09c7",
+    "Fixed keystore: updates now install without uninstall / \u098f\u0995\u0987 keystore \u09a6\u09bf\u09af\u09bc\u09c7 \u09b8\u09be\u0987\u09a8 \u2014 \u0986\u09a8\u0987\u09a8\u09b8\u09cd\u099f\u09b2 \u099b\u09be\u09a1\u09bc\u09be\u0987 \u0986\u09aa\u09a1\u09c7\u099f \u09b9\u09ac\u09c7",
+    "Beautiful animated update dialog with size and changelog / \u09b8\u09c1\u09a8\u09cd\u09a6\u09b0 \u0985\u09cd\u09af\u09be\u09a8\u09bf\u09ae\u09c7\u099f\u09c7\u09a1 \u0986\u09aa\u09a1\u09c7\u099f \u09a1\u09be\u09af\u09bc\u09be\u09b2\u0997 \u2014 \u09b8\u09be\u0987\u099c \u0986\u09b0 \u0995\u09bf \u0995\u09bf \u09ac\u09a6\u09b2\u09c7\u099b\u09c7 \u09a6\u09c7\u0996\u09be \u09af\u09be\u09ac\u09c7",
+    "Glowing glass UI and smart-hide floating window / \u0997\u09cd\u09b2\u09cb\u09af\u09bc\u09bf\u0982 \u0997\u09cd\u09b2\u09be\u09b8 UI \u0986\u09b0 \u09b8\u09cd\u09ae\u09be\u09b0\u09cd\u099f-\u09b9\u09be\u0987\u09a1 \u09ab\u09cd\u09b2\u09cb\u099f\u09bf\u0982 \u0989\u0987\u09a8\u09cd\u09a1\u09cb"
+  ],
+  "releaseDate": "2026-12-02",
+  "versionCode": 3,
+  "versionName": "1.2.0"
+}
