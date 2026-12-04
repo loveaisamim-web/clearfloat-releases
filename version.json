@@ -1,11 +1,11 @@
 {
-  "apkSizeBytes": 4865835,
-  "apkSizeMB": "4.6 MB",
+  "apkSizeBytes": 5233852,
+  "apkSizeMB": "5.0 MB",
   "apkUrl": "https://github.com/loveaisamim-web/clearfloat-releases/releases/download/latest/app-release.apk",
   "notes": [
-    "UI overhaul \u2014 smaller floating window with full text, compact app card, instant switch when you pick another app, multi-select apps, clean minimal home, muted colors, new logo, light-grey bubble with customization in Settings / \u0987\u0989\u0986\u0987 \u09a8\u09a4\u09c1\u09a8 \u2014 \u099b\u09cb\u099f \u0989\u0987\u09a8\u09cd\u09a1\u09cb, \u09b8\u09be\u09a5\u09c7 \u09b8\u09be\u09a5\u09c7 \u0985\u09cd\u09af\u09be\u09aa \u09ac\u09a6\u09b2, \u098f\u0995\u09be\u09a7\u09bf\u0995 \u0985\u09cd\u09af\u09be\u09aa \u09ac\u09c7\u099b\u09c7 \u09a8\u09c7\u0993\u09af\u09bc\u09be \u09af\u09be\u09ac\u09c7, \u09aa\u09b0\u09bf\u09b7\u09cd\u0995\u09be\u09b0 \u09b9\u09cb\u09ae, \u09a8\u09a4\u09c1\u09a8 \u09b2\u09cb\u0997\u09cb, \u09b9\u09be\u09b2\u0995\u09be \u09a7\u09c2\u09b8\u09b0 \u09ac\u09be\u09ac\u09b2"
+    "Release page fixed \u2014 the APK download link now appears at the very top of the release page / \u09b0\u09bf\u09b2\u09bf\u099c \u09aa\u09c7\u099c \u09a0\u09bf\u0995 \u0995\u09b0\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7 \u2014 APK \u09a1\u09be\u0989\u09a8\u09b2\u09cb\u09a1 \u09b2\u09bf\u0982\u0995 \u098f\u0996\u09a8 \u09b0\u09bf\u09b2\u09bf\u099c \u09aa\u09c7\u099c\u09c7\u09b0 \u09b8\u09ac\u09be\u09b0 \u0989\u09aa\u09b0\u09c7 \u09a5\u09be\u0995\u09ac\u09c7"
   ],
   "releaseDate": "2026-12-04",
-  "versionCode": 13,
-  "versionName": "1.6.0"
+  "versionCode": 16,
+  "versionName": "1.6.3"
 }
