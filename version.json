@@ -1,11 +1,11 @@
 {
-  "apkSizeBytes": 4844959,
+  "apkSizeBytes": 4846527,
   "apkSizeMB": "4.6 MB",
   "apkUrl": "https://github.com/loveaisamim-web/clearfloat-releases/releases/download/latest/app-release.apk",
   "notes": [
-    "Delete fix \u2014 the cleaner checkbox is now found and ticked, and the clear no longer stops when Lite opens instead of Settings / \u09a1\u09bf\u09b2\u09bf\u099f \u09a0\u09bf\u0995 \u09b9\u09af\u09bc\u09c7\u099b\u09c7 \u2014 \u0995\u09cd\u09b2\u09bf\u09a8\u09be\u09b0\u09c7\u09b0 \u099f\u09bf\u0995\u09ac\u09be\u0995\u09cd\u09b8 \u098f\u0996\u09a8 \u0996\u09c1\u0981\u099c\u09c7 \u09aa\u09be\u09af\u09bc, \u0986\u09b0 Lite \u0996\u09c1\u09b2\u09b2\u09c7\u0993 \u09a5\u09c7\u09ae\u09c7 \u09af\u09be\u09ac\u09c7 \u09a8\u09be"
+    "Cleaner fix \u2014 the greyed-out 'Accounts and settings' row is now tapped directly, the search retries for 5s, and a failed run reports exactly what the screen showed / \u0995\u09cd\u09b2\u09bf\u09a8\u09be\u09b0 \u09a0\u09bf\u0995 \u2014 \u09a7\u09c2\u09b8\u09b0 \u09b2\u09be\u0987\u09a8\u09c7 \u09b8\u09b0\u09be\u09b8\u09b0\u09bf \u099a\u09be\u09aa \u09a6\u09c7\u09ac\u09c7, \u0996\u09cb\u0981\u099c \u09eb \u09b8\u09c7\u0995\u09c7\u09a8\u09cd\u09a1 \u099a\u09b2\u09ac\u09c7, \u0986\u09b0 \u09a8\u09be \u09aa\u09c7\u09b2\u09c7 \u09b8\u09cd\u0995\u09cd\u09b0\u09bf\u09a8\u09c7 \u09af\u09be \u09a6\u09c7\u0996\u09c7\u099b\u09c7 \u09a4\u09be \u099c\u09be\u09a8\u09be\u09ac\u09c7"
   ],
   "releaseDate": "2026-12-04",
-  "versionCode": 10,
-  "versionName": "1.5.2"
+  "versionCode": 11,
+  "versionName": "1.5.3"
 }
