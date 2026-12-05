@@ -1,11 +1,11 @@
 {
-  "apkSizeBytes": 5236720,
+  "apkSizeBytes": 5237976,
   "apkSizeMB": "5.0 MB",
   "apkUrl": "https://github.com/loveaisamim-web/clearfloat-releases/releases/download/latest/app-release.apk",
   "notes": [
-    "Home now has a big Window On/Off button \u2014 turn the floating window on or off in one tap / \u09b9\u09cb\u09ae\u09c7 \u09ac\u09a1\u09bc Window On/Off \u09ac\u09be\u099f\u09a8 \u09af\u09cb\u0997 \u09b9\u09af\u09bc\u09c7\u099b\u09c7 \u2014 \u098f\u0995 \u099a\u09be\u09aa\u09c7 \u09ab\u09cd\u09b2\u09cb\u099f\u09bf\u0982 \u0989\u0987\u09a8\u09cd\u09a1\u09cb \u099a\u09be\u09b2\u09c1 \u09ac\u09be \u09ac\u09a8\u09cd\u09a7 \u0995\u09b0\u09c1\u09a8"
+    "The floating bubble now stays visible after clearing an app \u2014 clear the next app right away / \u0985\u09cd\u09af\u09be\u09aa \u09ae\u09c1\u099b\u09c7 \u09ab\u09c7\u09b2\u09be\u09b0 \u09aa\u09b0\u09c7\u0993 \u09ab\u09cd\u09b2\u09cb\u099f\u09bf\u0982 \u09ac\u09be\u09ac\u09b2\u099f\u09be \u098f\u0996\u09a8 \u09a5\u09c7\u0995\u09c7 \u09af\u09be\u09ac\u09c7 \u2014 \u09aa\u09b0\u09c7\u09b0 \u0985\u09cd\u09af\u09be\u09aa\u099f\u09be\u0993 \u09ae\u09c1\u099b\u09c7 \u09ab\u09c7\u09b2\u09c1\u09a8"
   ],
   "releaseDate": "2026-12-05",
-  "versionCode": 17,
-  "versionName": "1.6.4"
+  "versionCode": 18,
+  "versionName": "1.6.5"
 }
